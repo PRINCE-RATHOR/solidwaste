@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classified Report | Landfill Overflow</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-barba="wrapper">
+    <!-- Floating HUD Action Bar -->
+    <div class="action-bar">
+        <button class="theme-switch" id="theme-toggle">🌙</button>
+        <button class="action-btn" id="audio-toggle" onclick="if(window.toggleAudio)window.toggleAudio()">🔈</button>
+        <button class="action-btn" id="voice-toggle" onclick="if(window.toggleVoice)window.toggleVoice()">🎤</button>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- 3D Background Canvas (Persistent across pages) -->
+    <canvas id="webgl-bg" class="background-canvas"></canvas>
+
+    <main id="app" data-barba="container" data-barba-namespace="detail">
+        <section class="detail-section wrapper section-padding" style="min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 2rem;">
+            <div class="glass-card" style="max-width: 800px; width: 100%;">
+                <h1 class="highlight" style="font-size: 3rem;">Classified Intel: Landfill Mass</h1>
+                <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 2rem;">
+                    The Ghazipur landfill in Delhi has reached a height of over 65 meters, nearly as tall as the Taj Mahal. A significant portion of this recent exponential mass increase is directly correlated to non-biodegradable food delivery packaging (rigid PS, multi-layered plastics).
+                </p>
+                <div class="metrics-grid" style="margin-bottom: 3rem;">
+                    <div class="metric-box">
+                        <span class="m-label">Height Density</span>
+                        <span class="m-value">65m</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="m-label">Growth Rate</span>
+                        <span class="m-value" style="color: #FF453A;">+15% p.a.</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="m-label">Toxicity</span>
+                        <span class="m-value" style="color: #FF9F0A;">Severe</span>
+                    </div>
+                </div>
+                <a href="index.html" class="premium-btn secondary">
+                    <span style="font-size: 1.2rem; margin-right: 0.5rem;">←</span> Return to Command Center
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <!-- Barba for SPA Transitions -->
+    <script src="https://unpkg.com/@barba/core"></script>
+    
+    <!-- Lenis for Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Three.js for 3D Background & VR -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/three@0.128.0/examples/js/webxr/VRButton.js"></script>
+    
+    <!-- Chart.js for Graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+    <!-- Custom Logic -->
+    <script src="js/audio.js"></script>
+    <script src="js/voice.js"></script>
+    <script src="js/three-bg.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/router.js"></script>
+</body>
+</html>
